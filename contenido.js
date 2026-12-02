@@ -147,7 +147,7 @@ window.RECURSOS = [
     { texto: 'Canal de WhatsApp municipal', texto_va: 'Canal de WhatsApp municipal', texto_en: 'Town Council WhatsApp channel', url: 'https://whatsapp.com/channel/0029VaXObmI002T0b4D3Ix01' }
   ]},
   { grupo: 'Servicios para las personas', grupo_va: 'Serveis per a les persones', grupo_en: 'Social services', enlaces: [
-    { texto: 'Bienestar social', texto_va: 'Benestar social', texto_en: 'Social welfare', url: 'https://www.leliana.es/es/pagina/area-bienestar-social' },
+    { texto: 'Bienestar social', texto_va: 'Benestar social', texto_en: 'Social welfare', url: 'https://www.leliana.es/va/seccion/servicios-sociales' },
     { texto: 'Personas mayores', texto_va: 'Persones majors', texto_en: 'Older people', url: 'https://www.leliana.es/va/seccion/tercera-edad' },
     { texto: 'Juventud', texto_va: 'Joventut', texto_en: 'Young people', url: 'https://www.leliana.es/va/seccion/juventud' },
     { texto: 'Igualdad', texto_va: 'Igualtat', texto_en: 'Equality', url: 'https://www.leliana.es/va/seccion/igualdad' },
