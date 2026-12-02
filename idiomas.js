@@ -91,6 +91,7 @@ window.TEXTOS = {
     crono_3ft: 'Desembre de 2025', crono_3f: "Al·legacions davant del Síndic de Greuges, en resposta a l'informe de FGV.",
     crono_4t: "4 d'abril de 2026", crono_4: "Concentració a l'aparcament de l'estació: «Per un poble connectat i sense barreres».",
     crono_5t: '13 de novembre de 2025', crono_5: "Escrit a l'Ajuntament sobre el projecte de FGV per al pas a nivell.",
+    crono_8t: '9 de novembre de 2026', crono_8: "En la nostra reunió oberta a sòcies, socis i veïnat, rebutgem per unanimitat el pas inferior que planteja la Generalitat, pel risc d'inundació, per la inseguretat, sobretot per a les dones, i pel vandalisme. Demanem recuperar el pas a nivell de vianants.",
     crono_7t: '26 de novembre de 2026', crono_7: 'Intervenim en el torn de precs i preguntes del ple de l\'Ajuntament per a demanar a tots els grups polítics que diguen si ens donen suport per a recuperar el pas a nivell de vianants de l\'estació. <a href="https://www.youtube.com/watch?v=lVFdxgnELb4" target="_blank" rel="noopener">Veure el vídeo del ple</a> (canal de l\'Ajuntament).',
     crono_6t: 'Hui', crono_6: "Continuem amb reunions amb l'Ajuntament i altres organismes. Et contem les novetats a les nostres xarxes.",
 
@@ -242,6 +243,7 @@ window.TEXTOS = {
     crono_3ft: 'December 2025', crono_3f: "Submissions to the Síndic de Greuges in response to FGV's report.",
     crono_4t: '4 April 2026', crono_4: 'Rally in the station car park: «For a connected town without barriers».',
     crono_5t: '13 November 2025', crono_5: "Formal letter to the Town Council about FGV's project for the level crossing.",
+    crono_8t: '9 November 2026', crono_8: 'At our meeting open to members and residents, we unanimously rejected the underpass proposed by the regional government because of the risk of flooding, insecurity (especially for women) and vandalism. We ask for the pedestrian level crossing to be restored.',
     crono_7t: '26 November 2026', crono_7: 'During the questions time at the Town Council plenary meeting, we asked all political groups to say whether they support us in restoring the pedestrian level crossing at the station. <a href="https://www.youtube.com/watch?v=lVFdxgnELb4" target="_blank" rel="noopener">Watch the meeting video</a> (Town Council channel).',
     crono_6t: 'Today', crono_6: 'We keep meeting the Town Council and other bodies. We share the latest news on our social media.',
 
