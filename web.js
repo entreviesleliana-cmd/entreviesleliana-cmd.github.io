@@ -139,6 +139,9 @@
     listaVideos = (window.VIDEOS || []).slice().sort(porFecha);
     cont.innerHTML = listaVideos.length ? listaVideos.map(function (v, n) {
       var e = embed(v.url);
+      // solo_enlace: la red no deja insertar el vídeo (p. ej. por derechos de la música); se muestra una ficha con enlace.
+      if (v.solo_enlace) return tarjeta({ fecha: v.fecha, titulo: tr(v, 'titulo'), resumen: v.fuente ? t('autoria') + ': ' + v.fuente : '',
+        enlaces: [{ texto: t('ver_en') + ' ' + (e ? e.red : 'web'), url: v.url }] }, e ? e.red : '');
       if (!e) return '';
       return '<article class="noticia video"><div class="marco' + (e.vertical ? ' vertical' : '') + '">' +
         '<button class="cargar" data-n="' + n + '" style="' + (e.img ? 'background-image:url(' + e.img + ')' : '') + '" aria-label="' + esc(t('reproducir')) + ': ' + esc(tr(v, 'titulo')) + '">' +

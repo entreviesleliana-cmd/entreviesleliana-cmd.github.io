@@ -121,8 +121,15 @@ window.PALABRAS_BLOQUEADAS = ['casino', 'apuesta', 'betting', 'bonus', 'bono de 
    Pega la dirección del vídeo tal como la copias del navegador. Vale de:
    YouTube, Instagram (publicación o reel), TikTok y Facebook. Ejemplo:
    { fecha: '2026-04-04', titulo: 'Concentración por el paso a nivel', titulo_va: 'Concentració pel pas a nivell',
-     url: 'https://www.youtube.com/watch?v=XXXXXXXXXXX', fuente: 'Entrevies' } */
+     url: 'https://www.youtube.com/watch?v=XXXXXXXXXXX', fuente: 'Entrevies' }
+   Si al pulsarlo sale «No disponible» (la red no deja insertarlo), añade  solo_enlace: true
+   y se verá como una ficha con un botón que abre el vídeo en la red social. */
 window.VIDEOS = [
+  { fecha: '2026-09-13', titulo: 'Entrevies se presenta en l\'Eliana como nueva asociación vecinal',
+    titulo_va: "Entrevies es presenta a l'Eliana com a nova associació veïnal",
+    titulo_en: "Entrevies is introduced in l'Eliana as a new residents' association",
+    url: 'https://www.facebook.com/vivaleliana/videos/1451443543574090/', fuente: 'Vivaleliana',
+    solo_enlace: true } // Facebook no deja insertarlo en otras webs: se ve como ficha con enlace
 ];
 
 /* Canales de vídeo del pueblo (botones bajo los vídeos) */
